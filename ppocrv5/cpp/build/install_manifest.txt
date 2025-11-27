@@ -1,0 +1,6 @@
+/home/cat/duan/zifu/ppocrv5/cpp/install/./zifu
+/home/cat/duan/zifu/ppocrv5/cpp/install/model/general_ocr_002.png
+/home/cat/duan/zifu/ppocrv5/cpp/install/model/PP-OCRv5_mobile_det.rknn
+/home/cat/duan/zifu/ppocrv5/cpp/install/model/PP-OCRv5_mobile_rec.rknn
+/home/cat/duan/zifu/ppocrv5/cpp/install/lib/librknnrt.so
+/home/cat/duan/zifu/ppocrv5/cpp/install/lib/librga.so
